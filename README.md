@@ -16,6 +16,8 @@ and the work app that replaced monday.com.
   Claude/DeepSeek failover and per-call costing across 530K calls a month
 - [Client portal](https://github.com/kenneth-cheong/client-portal-case-study): reports, approvals,
   proofs and chat for 386 clients
+- [Recruitment portal (DigiATS)](https://github.com/kenneth-cheong/recruitment-portal-case-study):
+  AI CV scoring, interview scorecards and scheduled emails for the hiring team
 
 **Side projects (public):**
 - [paper-trader](https://github.com/kenneth-cheong/paper-trader): practise trading SGX and US
