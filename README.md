@@ -7,6 +7,16 @@ and the work app that replaced monday.com.
 **At work (private repos):** ~9,000 commits in 2026 · 218 AWS Lambda functions ·
 530K+ LLM calls a month across Claude, OpenAI, Gemini and DeepSeek
 
+**Case studies of my work (code is private):**
+- [DigiWorkflow](https://github.com/kenneth-cheong/digiworkflow-case-study): replacing monday.com
+  company-wide (1,060 boards, 7,040 automations, 114 GB of files moved)
+- [DigiMetrics data platform](https://github.com/kenneth-cheong/digimetrics-data-platform-case-study):
+  SEO, AI-search and marketing data from 9 sources on 218 AWS Lambdas
+- [LLM routing and cost metering](https://github.com/kenneth-cheong/llm-routing-and-cost-metering-case-study):
+  Claude/DeepSeek failover and per-call costing across 530K calls a month
+- [Client portal](https://github.com/kenneth-cheong/client-portal-case-study): reports, approvals,
+  proofs and chat for 386 clients
+
 **Side projects (public):**
 - [paper-trader](https://github.com/kenneth-cheong/paper-trader): practise trading SGX and US
   stocks with virtual cash; Claude-run funds trade under hard risk limits and are scored on
