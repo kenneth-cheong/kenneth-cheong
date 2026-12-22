@@ -4,18 +4,18 @@ Tech Lead at MediaOne in Singapore. I ran SEO for 30+ client campaigns, then bui
 platform the agency now runs on: SEO and AI-search data, client reporting, a client portal
 and the work app that replaced monday.com.
 
-**At work (private repos):** ~9,000 commits in 2026 · 218 AWS Lambda functions ·
-530K+ LLM calls a month across Claude, OpenAI, Gemini and DeepSeek
+**At work (private repos):** 10,300+ commits in 2026 · 180 AWS Lambda functions ·
+~156K LLM calls in November 2026 across Claude, OpenAI, Gemini and DeepSeek
 
 **Case studies of my work (code is private):**
 - [DigiWorkflow](https://github.com/kenneth-cheong/digiworkflow-case-study): replacing monday.com
   company-wide (1,060 boards, 7,040 automations, 114 GB of files moved)
 - [DigiMetrics data platform](https://github.com/kenneth-cheong/digimetrics-data-platform-case-study):
-  SEO, AI-search and marketing data from 9 sources on 218 AWS Lambdas
+  SEO, AI-search and marketing data from 9 sources on 180 AWS Lambdas
 - [LLM routing and cost metering](https://github.com/kenneth-cheong/llm-routing-and-cost-metering-case-study):
-  Claude/DeepSeek failover and per-call costing across 530K calls a month
+  Claude/DeepSeek failover, with every call costed by model, tool and caller
 - [Client portal](https://github.com/kenneth-cheong/client-portal-case-study): reports, approvals,
-  proofs and chat for 386 clients
+  proofs and chat for 380+ clients
 - [Recruitment portal (DigiATS)](https://github.com/kenneth-cheong/recruitment-portal-case-study):
   AI CV scoring, interview scorecards and scheduled emails for the hiring team
 
