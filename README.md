@@ -14,6 +14,8 @@ and the work app that replaced monday.com.
   SEO, AI-search and marketing data from 9 sources on 180 AWS Lambdas
 - [LLM routing and cost metering](https://github.com/kenneth-cheong/llm-routing-and-cost-metering-case-study):
   Claude/DeepSeek failover, with every call costed by model, tool and caller
+- [Cross-cloud standby](https://github.com/kenneth-cheong/cross-cloud-standby-case-study): automatic
+  failover from AWS to a cold standby on Google Cloud, rehearsed there and back
 - [Client portal](https://github.com/kenneth-cheong/client-portal-case-study): reports, approvals,
   proofs and chat for 380+ clients
 - [Recruitment portal (DigiATS)](https://github.com/kenneth-cheong/recruitment-portal-case-study):
